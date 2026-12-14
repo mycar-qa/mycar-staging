@@ -177,6 +177,12 @@
    excludes the top safe area. Keep the dynamic layout during text entry. */
 @media (max-width: 639px) and (display-mode: standalone) {
   @supports (-webkit-touch-callout: none) and (height: 100lvh) {
+    /* Match the signed-in page backing beneath the translucent status bar. */
+    html:has(body > #mycar-app-shell:not([hidden])),
+    body:has(> #mycar-app-shell:not([hidden])) {
+      background-color: var(--mc-navy);
+    }
+
     html:has(#mycar-app-shell:not([hidden])):not(:has(:is(input, textarea, [contenteditable]):focus)),
     body:has(> #mycar-app-shell:not([hidden])):not(:has(:is(input, textarea, [contenteditable]):focus)),
     body:not(:has(:is(input, textarea, [contenteditable]):focus)) > #mycar-app-shell:not([hidden]) {

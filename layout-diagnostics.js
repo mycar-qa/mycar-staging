@@ -60,7 +60,7 @@
     await new Promise(resolve => requestAnimationFrame(resolve));
     const viewport = window.visualViewport;
     const data = {
-      build: 'staging-1.0.1-ios-standalone-lvh.1',
+      build: 'staging-1.0.1-ios-standalone-chrome.1',
       screen: { width: screen.width, height: screen.height, availWidth: screen.availWidth, availHeight: screen.availHeight },
       devicePixelRatio,
       window: { innerWidth, innerHeight, outerWidth, outerHeight },
