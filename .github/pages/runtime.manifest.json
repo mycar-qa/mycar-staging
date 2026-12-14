@@ -1,19 +1,19 @@
 {
   "candidate": {
-    "fileCount": 55,
+    "fileCount": 54,
     "files": {
       "app.js": "b585382f68c57c346a798e1eb6056f9f806de9b89bf3a6847cfda6e2e3866e5b",
       "auth-config.js": "fca0ef516bbf78d17215b1e86bb3c122bd7f1b69cb2b4ab339603403eca5198d",
       "auth.js": "3d8e29fd4a06f97b8b1d1193de3d4a451d9c3b36d9fb0334280ec41ccd2d64f0",
       "backup-preview.js": "4249ef90d38753c6415f3400a51a9e6de951b6ddeb04ea7458c904bfb92d3a31",
       "cloud-sync.js": "c48ef0081ac98df6a6810be1ea6a8b2ccb61aaa8bfecf158e7fdc3ef88d595ab",
-      "index.html": "7e20a3c34edf61955f60b66fe5c3feb0e42f5fc491b69647594edd481d3251a4",
+      "index.html": "d196a95e8a63a45db0b2592bd76b8c6b9c35b6da014517a52daf79cf7442403f",
       "manifest.webmanifest": "5cdafd901f2f1c9b8944b5c843162a29cce4e878934a68d48d5b25c760d403db",
       "receipt-guard.js": "1c6dd071152d48139d56a4019904cc9d5d7d52e2a0c802162df3e3d895128856",
       "receipt-integrated-ui.js": "77d2c1c336ca6a3d9a8235d8527904f1d7192cc475e7e2fc558d8993602838a4",
       "restore-dry-run.js": "1bc0b8eb125329183c8fb3ba0431a1cc854230276a4e74df6efc301bfb0ce7cb",
       "rpc-restore.js": "f7b03ddd47d6c39d7e12fe5c060e38819acc334b25fc9659adb9c46f95feccf9",
-      "service-worker.js": "3f709c1b9b438a78ff5bf87d3aeb9830bb7f2f835de0f644d94a23e6e9935c70",
+      "service-worker.js": "dafee9f176376d78f81cb5b495b2b31821157316dbf263d7733b6871ed230e09",
       "sync-health.js": "cc3a6143f118855b6ca247eb8e615e9ac30a1778fccfda68cfd5656bd087eed5",
       "third-party-licenses.html": "f66a5daf6859af12da718faa862e93ab8927f341413a35a8d797dcef3e80f992",
       "tng-import.js": "54faddbf9f03cbd753797b64cafeaea88f33460184f64d7206c72957d3ad43cd",
@@ -55,8 +55,7 @@
       "paddle-integrated/assets/worker-entry-C9UNuyOJ-EhIzhVdm.js": "477db3f009c118823a5f9ebe15f1e96c1c464165715ba28a9884290f61addf52",
       "paddle-integrated/models/PP-OCRv5_mobile_det_onnx_infer.tar": "781056046c9ed77a15c94681605db6a0f62317c2e9cce6931c71da2478d4bc30",
       "paddle-integrated/models/PP-OCRv5_mobile_rec_onnx_infer.tar": "f7e792bc836f36e7ef895ad47c426d75b0b75b1650caa6d63fe9418441ffba8c",
-      "layout-diagnostics.js": "9a35a5036f24255036b9df4fb50deb68134b64c6c17840cce3feb81bf6a61cea",
-      "layout-diagnostics.webmanifest": "6504be3a877fcd685dca493eb8aeeef7df5d8d81c09f190fab2eba686b0eaaae"
+      "layout-diagnostics.js": "830b3f66646a29cde22d3d35221a1d3fc638b6d2ca675bf98f5c1d4da9cf5795"
     }
   }
 }
