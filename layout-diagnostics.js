@@ -7,7 +7,8 @@
     'max-height', 'top', 'right', 'bottom', 'left', 'padding-top',
     'padding-right', 'padding-bottom', 'padding-left', 'margin-top',
     'margin-right', 'margin-bottom', 'margin-left', 'overflow-y', 'flex',
-    'border-top-width', 'border-bottom-width', 'background-color'
+    'border-top-width', 'border-bottom-width', 'background-color',
+    'background-image', 'box-shadow'
   ];
   function measure(selector) {
     const element = document.querySelector(selector);
@@ -59,7 +60,7 @@
     await new Promise(resolve => requestAnimationFrame(resolve));
     const viewport = window.visualViewport;
     const data = {
-      build: 'staging-1.0.1-ios-viewport-baseline.1',
+      build: 'staging-1.0.1-ios-standalone-lvh.1',
       screen: { width: screen.width, height: screen.height, availWidth: screen.availWidth, availHeight: screen.availHeight },
       devicePixelRatio,
       window: { innerWidth, innerHeight, outerWidth, outerHeight },
