@@ -158,3 +158,23 @@
   #header-vehicle-select { max-width: 51vw !important; }
   #main-content { padding-left: 10px !important; padding-right: 10px !important; }
 }
+
+/* Keep the iPhone Home Screen shell in flow and paint the page behind the dock. */
+@media (max-width: 639px) and (display-mode: standalone) {
+  @supports (-webkit-touch-callout: none) {
+    html:has(#mycar-app-shell:not([hidden])),
+    body:has(> #mycar-app-shell:not([hidden])) {
+      background-color: var(--mc-surface, #fff);
+    }
+
+    #mycar-app-shell:not([hidden]) {
+      position: relative !important;
+      inset: auto !important;
+      height: 100% !important;
+    }
+
+    #mycar-app-shell > nav {
+      padding-bottom: max(8px, env(safe-area-inset-bottom, 0px)) !important;
+    }
+  }
+}
