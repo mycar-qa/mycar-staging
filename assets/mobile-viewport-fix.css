@@ -159,18 +159,12 @@
   #main-content { padding-left: 10px !important; padding-right: 10px !important; }
 }
 
-/* Keep the iPhone Home Screen shell in flow and paint the page behind the dock. */
-@media (max-width: 639px) and (display-mode: standalone) {
+/* Restore the Production mobile geometry on iOS in both browser and app windows. */
+@media (max-width: 639px) {
   @supports (-webkit-touch-callout: none) {
-    html:has(#mycar-app-shell:not([hidden])),
-    body:has(> #mycar-app-shell:not([hidden])) {
-      background-color: var(--mc-surface, #fff);
-    }
-
     #mycar-app-shell:not([hidden]) {
-      position: relative !important;
-      inset: auto !important;
-      height: 100% !important;
+      height: 100dvh !important;
+      max-height: 100dvh !important;
     }
 
     #mycar-app-shell > nav {
