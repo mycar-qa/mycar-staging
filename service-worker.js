@@ -1,6 +1,6 @@
 /* MYCAR scoped PWA cache. Do not delete unrelated origin caches. */
 const CACHE_PREFIX='mycar-rc:'+self.registration.scope+':';
-const CACHE=CACHE_PREFIX+'staging-premium.1.0.1-quick-entry.1.1.1-consolidated.1';
+const CACHE=CACHE_PREFIX+'staging-premium.1.0.1-quick-entry.1.1.2-optional.1';
 const SHELL=['./','./index.html','./auth-config.js?v=3.5.0-rc.2-production.1','./auth.js?v=3.5.0-rc.2-production.1','./cloud-sync.js?v=3.5.0-rc.2-production.1-qe111','./app.js?v=3.5.4-service-ui.1-qe111','./receipt-guard.js?v=3.5.0-ocr-v9-candidate.1','./receipt-integrated-ui.js?v=3.5.0-ocr-v9-candidate.1','./sync-health.js?v=3.5.0-rc.2-production.1','./restore-dry-run.js?v=3.5.0-rc.2-production.1','./backup-preview.js?v=3.5.0-rc.2-production.1','./rpc-restore.js?v=3.5.0-rc.2-production.1','./tng-import.js?v=3.5.0-rc.2-production.1','./vehicle-photos.js?v=3.5.0-rc.2-production.1','./manifest.webmanifest','./assets/auth.css?v=3.5.0-rc.2-production.1','./assets/app.css?v=3.5.0-rc.2-production.1-premium.1.0.1','./assets/car-photos.css?v=3.5.0-rc.2-production.1','./assets/tng-import.css?v=3.5.0-rc.2-production.1','./assets/mobile-viewport-fix.css?v=3.5.0-rc.2-production.1-premium.1.0.1-ios-standalone-chrome.1','./assets/sync-health.css?v=3.5.0-rc.2-production.1','./assets/backup-preview.css?v=3.5.0-rc.2-production.1'];
 SHELL.push('./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./assets/toyota-corolla-cross-3q.webp');
 SHELL.push(
@@ -10,7 +10,7 @@ SHELL.push(
  './assets/premium-ui/minimal_mint_wave_gradient_background.webp',
  './assets/premium-ui/soft_mint_wave_ribbons.webp'
 );
-SHELL.push('./quick-entry.js?v=1.1.1','./assets/quick-entry.css?v=1.1.1');
+SHELL.push('./quick-entry.js?v=1.1.2','./assets/quick-entry.css?v=1.1.1');
 const SCOPE=new URL(self.registration.scope).pathname;
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith(CACHE_PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

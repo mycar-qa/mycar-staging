@@ -7,13 +7,13 @@
       "auth.js": "135a0bce1e67adf0f974230436086cbb1075227978011fb27a453a78cc247335",
       "backup-preview.js": "4249ef90d38753c6415f3400a51a9e6de951b6ddeb04ea7458c904bfb92d3a31",
       "cloud-sync.js": "c48ef0081ac98df6a6810be1ea6a8b2ccb61aaa8bfecf158e7fdc3ef88d595ab",
-      "index.html": "52ea5feee0c84e37a62e26bbeb999f18bbaecd8f79a1539a01354b5046d4995e",
+      "index.html": "9ef4510932b411b30c4a89e4a5f74823e64ddcc923a1255ce73489c22ad9a6ee",
       "manifest.webmanifest": "5cdafd901f2f1c9b8944b5c843162a29cce4e878934a68d48d5b25c760d403db",
       "receipt-guard.js": "1c6dd071152d48139d56a4019904cc9d5d7d52e2a0c802162df3e3d895128856",
       "receipt-integrated-ui.js": "77d2c1c336ca6a3d9a8235d8527904f1d7192cc475e7e2fc558d8993602838a4",
       "restore-dry-run.js": "1bc0b8eb125329183c8fb3ba0431a1cc854230276a4e74df6efc301bfb0ce7cb",
       "rpc-restore.js": "f7b03ddd47d6c39d7e12fe5c060e38819acc334b25fc9659adb9c46f95feccf9",
-      "service-worker.js": "b3ccfb823a2b7b7c40b7754ffdbb2ac872c6843c0cef03810ca2eb8e14b5d45e",
+      "service-worker.js": "29fd63cc773100286bd86cc064989c166451016cbac2105799b8ad872bd45891",
       "sync-health.js": "cc3a6143f118855b6ca247eb8e615e9ac30a1778fccfda68cfd5656bd087eed5",
       "third-party-licenses.html": "f66a5daf6859af12da718faa862e93ab8927f341413a35a8d797dcef3e80f992",
       "tng-import.js": "54faddbf9f03cbd753797b64cafeaea88f33460184f64d7206c72957d3ad43cd",
@@ -55,7 +55,7 @@
       "paddle-integrated/assets/worker-entry-C9UNuyOJ-EhIzhVdm.js": "477db3f009c118823a5f9ebe15f1e96c1c464165715ba28a9884290f61addf52",
       "paddle-integrated/models/PP-OCRv5_mobile_det_onnx_infer.tar": "781056046c9ed77a15c94681605db6a0f62317c2e9cce6931c71da2478d4bc30",
       "paddle-integrated/models/PP-OCRv5_mobile_rec_onnx_infer.tar": "f7e792bc836f36e7ef895ad47c426d75b0b75b1650caa6d63fe9418441ffba8c",
-      "quick-entry.js": "3796f9a07df2a14c380f88a518ba5a8f5b951b70aa192a640114c5ead1f6f7a6",
+      "quick-entry.js": "a920b21dfbf6a3438d9c2ebc818ff7b235ae7383bbfad3fd11b74ddaba768f50",
       "assets/quick-entry.css": "d8a6e678eb1b95f1107e086e53ceb1925be57b764ff677a10bb05df22748d660"
     }
   }
